@@ -6,6 +6,7 @@ You (or your plugin manager) put your plugins here
 ´´´
 $HOME/.vim/pack/{anyname}/start/{plugin_name}/{same stuff as in $HOME/.vim, "autoload", "after", "plugin", etc.}
 ´´´
+
 same as above, but only loaded on demand with :packadd {plugin_name}.
 
 ´´´
@@ -18,15 +19,15 @@ Using this you can have lazy loading. You can also put color schemes under "opt"
 
 I have $HOME/.vim/pack/{integrated,local,minpac}
 
-- "minpac" is for plugins installed via minpac plugin manager
-- "local" has symlinks to plugins that I planned to publish but didn't come around to it yet
-- "integrated" is plugins that I keep as part of the configuration. This directory is under git source control. This is for convenience only. Mostly because I wanted to utilize "autoload" functionality, but did wan't to pollute $HOME/.vim/autoload.
+- "minpac" is for plugins installed via minpac plugin manager  
+- "local" has symlinks to plugins that I planned to publish but didn't come around to it yet. 
+- "integrated" is plugins that I keep as part of the configuration. This directory is under git source control. This is for convenience only. Mostly because I wanted to utilize "autoload" functionality, but did wan't to pollute $HOME/.vim/autoload.  
 
 # Details
 
-At the heart of it all is the 'runtimepath' setting. It was present before the new package system. The plugin managers like pathogen used to modify it directly. Now they don't have to, Vim does it automatically.
+At the heart of it all is the 'runtimepath' setting. It was present before the new package system. The plugin managers like pathogen used to modify it directly. Now they don't have to, Vim does it automatically.  
 
-You can take a look at 'runtimepath' value with :set runtimepath?. It is a list of directories where Vim will source *.vim files from. Each directory has the same structure. It can contain "plugin", "color", "ftdetect", etc. The directories will be processed in the order they appear in 'runtimepath'.
+You can take a look at 'runtimepath' value with :set runtimepath?. It is a list of directories where Vim will source *.vim files from. Each directory has the same structure. It can contain "plugin", "color", "ftdetect", etc. The directories will be processed in the order they appear in 'runtimepath'.  
 
 # References
 
@@ -80,15 +81,17 @@ Plugin 'vim-scripts/matchit.zip'
 
 https://opensource.com/article/20/2/how-install-vim-plugins
 
+
 # plugins
 https://vimawesome.com/
 
+
 ---
 Nerd fonts install
-> brew install fontconfig
-> brew install --cask font-jetbrains-mono-nerd-font
-> brew install --cask font-meslo-lg-nerd-font
-> brew install --cask font-noto-nerd-font
+> brew install fontconfig  
+> brew install --cask font-jetbrains-mono-nerd-font  
+> brew install --cask font-meslo-lg-nerd-font  
+> brew install --cask font-noto-nerd-font  
 
 colorthemes
 https://github.com/NLKNguyen/papercolor-theme from https://vimcolorschemes.com/i/top

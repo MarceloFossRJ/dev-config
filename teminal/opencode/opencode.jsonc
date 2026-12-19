@@ -18,15 +18,15 @@
       },
       "models": {
         "coder": {
-          "modelID": "qwen3.6:27b-coding-mxfp8",
-          "name": "Qwen 3.6 Coder (27B)",
+          "modelID": "qwen3-coder:30b",
+          "name": "Qwen3 coder (30B)",
           "capabilities": {
             "tools": true
           }
         },
         "fast": {
-          "modelID": "qwen3.8:27b-mlx",
-          "name": "Qwen 3.8 (27B)",
+          "modelID": "qwen3.5:9b",
+          "name": "Qwen 3.5 (9B)",
           "capabilities": {
             "tools": true
           }
